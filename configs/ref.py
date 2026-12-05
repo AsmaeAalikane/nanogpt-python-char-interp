@@ -1,0 +1,22 @@
+
+out_dir = '/content/drive/MyDrive/nanogpt_project/out_ref'
+dataset = 'python_char'
+n_layer = 4
+n_head = 4
+n_embd = 256
+block_size = 256
+batch_size = 64
+dropout = 0.2
+learning_rate = 1e-3
+max_iters = 2000
+lr_decay_iters = 2000
+min_lr = 1e-4
+warmup_iters = 100
+beta2 = 0.99
+eval_interval = 250
+eval_iters = 100
+log_interval = 50
+always_save_checkpoint = False
+dtype = 'float16'
+compile = False
+wandb_log = False
