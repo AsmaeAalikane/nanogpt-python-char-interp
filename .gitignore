@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# projet
+data/processed/*.bin
+data/raw/
+checkpoints/
+*.pt
