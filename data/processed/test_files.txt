@@ -1,0 +1,15 @@
+/usr/lib/python3.13/pdb.py
+/usr/lib/python3.13/json/tool.py
+/usr/lib/python3.13/encodings/iso8859_5.py
+/usr/lib/python3.13/zoneinfo/_common.py
+/usr/lib/python3.13/json/__init__.py
+/usr/lib/python3.13/keyword.py
+/usr/lib/python3.13/curses/textpad.py
+/usr/lib/python3.13/encodings/shift_jis_2004.py
+/usr/lib/python3.13/importlib/resources/simple.py
+/usr/lib/python3.13/posixpath.py
+/usr/lib/python3.13/ctypes/__init__.py
+/usr/lib/python3.13/_osx_support.py
+/usr/lib/python3.13/_pyrepl/_threading_handler.py
+/usr/lib/python3.13/mailbox.py
+/usr/lib/python3.13/encodings/euc_jis_2004.py

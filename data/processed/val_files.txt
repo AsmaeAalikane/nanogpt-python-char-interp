@@ -1,0 +1,15 @@
+/usr/lib/python3.13/shutil.py
+/usr/lib/python3.13/ctypes/util.py
+/usr/lib/python3.13/xml/sax/__init__.py
+/usr/lib/python3.13/importlib/_abc.py
+/usr/lib/python3.13/zipfile/_path/glob.py
+/usr/lib/python3.13/encodings/palmos.py
+/usr/lib/python3.13/encodings/utf_8.py
+/usr/lib/python3.13/importlib/machinery.py
+/usr/lib/python3.13/concurrent/futures/thread.py
+/usr/lib/python3.13/encodings/koi8_r.py
+/usr/lib/python3.13/encodings/cp863.py
+/usr/lib/python3.13/signal.py
+/usr/lib/python3.13/_pyrepl/windows_console.py
+/usr/lib/python3.13/subprocess.py
+/usr/lib/python3.13/pathlib/_abc.py
